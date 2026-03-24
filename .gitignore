@@ -1,0 +1,10 @@
+code .gitignore
+```
+
+**Paste this inside and save (`Ctrl+S`):**
+```
+venv/
+*.db
+__pycache__/
+*.pyc
+.env

@@ -1,0 +1,53 @@
+order_id,customer,region,product,quantity,unit_price,date
+1001,Amit Kumar,North,Laptop,2,75000,05-01-2024
+1002,Priya Sharma,South,Phone,1,25000,07-01-2024
+1003,,West,Laptop,1,75000,09-01-2024
+1004,Diana Fernandez,North,Tablet,3,30000,10-01-2024
+1002,Priya Sharma,South,Phone,1,25000,07-01-2024
+1005,Eve Thomas,East,Phone,2,25000,invalid-date
+1006,Frank D'Souza,West,Tablet,0,30000,15-01-2024
+1007,Gaurav Mehta,North,Laptop,1,75000,17-01-2024
+1008,Heena Patel,East,Phone,3,25000,18-01-2024
+1009,Ishaan Roy,South,Tablet,2,30000,20-01-2024
+1010,Jyoti Nair,West,Laptop,1,75000,22-01-2024
+1011,Karan Bose,North,Phone,4,25000,23-01-2024
+1012,,East,Tablet,1,30000,25-01-2024
+1013,Meena Joshi,South,Laptop,2,75000,27-01-2024
+1014,Nikhil Rao,West,Phone,1,25000,28-01-2024
+1015,Olivia Mathew,North,Tablet,3,30000,30-01-2024
+1016,Pooja Singh,East,Laptop,1,75000,01-02-2024
+1017,Qasim Ali,South,Phone,2,25000,03-02-2024
+1018,Ritu Verma,West,Tablet,0,30000,05-02-2024
+1019,Suresh Pillai,North,Laptop,1,75000,07-02-2024
+1020,Tina George,East,Phone,3,25000,08-02-2024
+1021,Uday Chopra,South,Tablet,2,30000,10-02-2024
+1022,Vandana Menon,West,Laptop,1,75000,12-02-2024
+1023,Wasim Khan,North,Phone,1,25000,14-02-2024
+1024,Xerxes Davar,East,Tablet,2,30000,bad-date
+1025,Yamini Reddy,South,Laptop,1,75000,17-02-2024
+1026,Zara Sheikh,West,Phone,3,25000,19-02-2024
+1027,Arjun Das,North,Tablet,1,30000,20-02-2024
+1028,Bhavna Iyer,East,Laptop,2,75000,22-02-2024
+1029,Chetan Malhotra,South,Phone,0,25000,24-02-2024
+1030,Deepa Nambiar,West,Tablet,1,30000,25-02-2024
+1031,Elan Murugan,North,Laptop,3,75000,27-02-2024
+1032,,South,Phone,1,25000,28-02-2024
+1033,Geeta Saxena,East,Tablet,2,30000,01-03-2024
+1034,Harish Tiwari,West,Laptop,1,75000,03-03-2024
+1035,Indira Kulkarni,North,Phone,4,25000,05-03-2024
+1036,Jayesh Parekh,East,Tablet,1,30000,07-03-2024
+1037,Kavita Desai,South,Laptop,2,75000,09-03-2024
+1038,Lokesh Gupta,West,Phone,1,25000,10-03-2024
+1039,Manju Shetty,North,Tablet,3,30000,12-03-2024
+1028,Bhavna Iyer,East,Laptop,2,75000,22-02-2024
+1040,Neeraj Aggarwal,South,Phone,1,25000,15-03-2024
+1041,Omkar Jain,West,Laptop,0,75000,17-03-2024
+1042,Parveen Kaur,North,Tablet,2,30000,18-03-2024
+1043,Qadir Hussain,East,Phone,1,25000,20-03-2024
+1044,Rashmi Pillai,South,Laptop,3,75000,22-03-2024
+1045,Sanjay Bhatt,West,Tablet,1,30000,not-a-date
+1046,Tanvi Sood,North,Phone,2,25000,25-03-2024
+1047,Umesh Patil,East,Laptop,1,75000,27-03-2024
+1048,Vimala Nair,South,Tablet,4,30000,28-03-2024
+1049,Waqar Siddiqui,West,Phone,1,25000,30-03-2024
+1050,Yashica Batra,North,Laptop,2,75000,31-03-2024
